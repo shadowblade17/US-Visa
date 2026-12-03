@@ -8,16 +8,36 @@
 - MongoDB: https://account.mongodb.com/account/login
 - Data link: https://www.kaggle.com/datasets/moro23/easyvisa-dataset
 
+
 ## Git commands
 
-```git add .```
+```bash
+git add .
 
-```git commit -m "Updated"```
+git commit -m "Updated"
 
-```git push origin main```
+git push origin main
+```
+
 
 ## How to run?
 
-```conda create -n visa python=3.8 -y```
-```conda activate visa```
-```pip install -r requirements.txt```
+```bash
+conda create -n visa python=3.8 -y
+```
+
+```bash
+conda activate visa
+```
+
+```bash
+pip install -r requirements.txt
+```
+
+## Workflow:
+
+1. constants
+2. entity
+3. components
+4. pipeline
+5. Main file
